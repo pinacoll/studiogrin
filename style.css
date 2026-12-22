@@ -22,8 +22,8 @@
   --radius-s: 9px;
   --shadow: 0 10px 30px rgba(30, 66, 52, .07);
   --max: 1080px;
-  --sans: "Pretendard", "Noto Sans KR", "Noto Sans CJK KR", "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
-  --serif: "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", "Noto Serif JP", "Noto Serif CJK JP", "Yu Mincho", "Hiragino Mincho ProN", "AppleMyungjo", Georgia, "Times New Roman", serif;
+  --sans: "Pretendard", "Noto Sans KR", "Noto Sans CJK KR", "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, "Noto Sans SC", "Noto Sans CJK SC", "Noto Sans Thai", "Noto Sans Thai Looped", "Leelawadee UI", sans-serif;
+  --serif: "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", "Noto Serif JP", "Noto Serif CJK JP", "Yu Mincho", "Hiragino Mincho ProN", "AppleMyungjo", Georgia, "Times New Roman", "Noto Serif SC", "Noto Serif CJK SC", "Noto Serif Thai", serif;
 }
 
 *, *::before, *::after{ box-sizing: border-box; }
@@ -45,13 +45,33 @@ body{
 html[lang="en"] body{ word-break: normal; }
 html[lang="ja"] body{ word-break: normal; line-break: strict; }
 html[lang="ja"] .eyebrow{ letter-spacing: .08em; }
-/* 영어·일본어는 상품명이 길어 표 머리글의 줄바꿈을 허용 */
-html[lang="en"] thead th, html[lang="ja"] thead th{ white-space: normal; overflow-wrap: normal; }
-html[lang="en"] tbody th, html[lang="ja"] tbody th{ white-space: normal; min-width: 112px; }
+
+/* ---------- 중국어 간체(zh-Hans) · 베트남어(vi) · 태국어(th) ---------- */
+/* 태국어·중국어·베트남어 성조/모음 결합 문자를 위한 언어별 폰트 스택 */
+html[lang="zh-Hans"]{
+  --sans: "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans JP", "Noto Sans CJK JP", "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", "Noto Serif KR", "Noto Serif JP", Georgia, "Times New Roman", serif;
+}
+html[lang="zh-Hans"] body{ word-break: normal; line-break: strict; }
+html[lang="zh-Hans"] .eyebrow{ letter-spacing: .06em; }
+html[lang="vi"] body{ word-break: normal; }
+html[lang="vi"] .eyebrow{ letter-spacing: .06em; }
+html[lang="th"]{
+  --sans: "Noto Sans Thai", "Noto Sans Thai Looped", "Leelawadee UI", "Thonburi", "Sukhumvit Set", "Tahoma", "Noto Sans", "Noto Sans KR", "Noto Sans CJK KR", "Noto Sans SC", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Noto Serif Thai", "Noto Sans Thai", "Leelawadee UI", "Thonburi", "Noto Serif KR", "Noto Serif JP", Georgia, "Times New Roman", serif;
+}
+html[lang="th"] body{ word-break: normal; line-break: normal; line-height: 1.85; }
+html[lang="th"] .eyebrow{ letter-spacing: .04em; }
+html[lang="th"] h1, html[lang="th"] h2, html[lang="th"] h3, html[lang="th"] h4, html[lang="th"] .brand-name{ line-height: 1.55; }
+html[lang="th"] .hero h1{ line-height: 1.45; }
+
+/* 영어·일본어·중국어·베트남어·태국어는 상품명이 길어 표 머리글의 줄바꿈을 허용 */
+html[lang="en"] thead th, html[lang="ja"] thead th, html[lang="zh-Hans"] thead th, html[lang="vi"] thead th, html[lang="th"] thead th{ white-space: normal; overflow-wrap: normal; }
+html[lang="en"] tbody th, html[lang="ja"] tbody th, html[lang="zh-Hans"] tbody th, html[lang="vi"] tbody th, html[lang="th"] tbody th{ white-space: normal; min-width: 112px; }
 /* 가격·소요시간·예약금 같은 짧은 열은 단어가 쪼개지지 않게 */
-html[lang="en"] td.num, html[lang="ja"] td.num,
-html[lang="en"] td.num + td, html[lang="ja"] td.num + td,
-html[lang="en"] td.num + td + td, html[lang="ja"] td.num + td + td{ white-space: nowrap; }
+html[lang="en"] td.num, html[lang="ja"] td.num, html[lang="zh-Hans"] td.num, html[lang="vi"] td.num, html[lang="th"] td.num,
+html[lang="en"] td.num + td, html[lang="ja"] td.num + td, html[lang="zh-Hans"] td.num + td, html[lang="vi"] td.num + td, html[lang="th"] td.num + td,
+html[lang="en"] td.num + td + td, html[lang="ja"] td.num + td + td, html[lang="zh-Hans"] td.num + td + td, html[lang="vi"] td.num + td + td, html[lang="th"] td.num + td + td{ white-space: nowrap; }
 
 img{ max-width: 100%; height: auto; }
 
@@ -91,13 +111,14 @@ a:hover{ color: var(--green); }
 }
 .lang-icon{ font-size: 13px; line-height: 1; opacity: .8; }
 .lang-switch{
-  display: inline-flex; align-items: center; gap: 2px;
+  display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px;
   padding: 3px; border: 1px solid var(--green-line); border-radius: 999px;
-  background: var(--green-soft);
+  background: var(--green-soft); max-width: 100%;
 }
 .lang-switch a{
-  display: inline-block; padding: 3px 11px; border-radius: 999px;
-  font-size: 13px; font-weight: 700; line-height: 1.5; letter-spacing: .01em;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 28px; padding: 3px 12px; border-radius: 999px;
+  font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: .01em;
   color: var(--green); text-decoration: none; white-space: nowrap;
 }
 .lang-switch a:hover{ background: rgba(255, 255, 255, .7); }
@@ -350,6 +371,13 @@ tr.sub th{ background: var(--green-soft); color: var(--green); }
 .footer-legal p{ margin: 0 0 4px; }
 .footer-legal .tbd{ background: rgba(255,255,255,.14); color: #fff; border-color: rgba(255,255,255,.3); }
 
+/* 언어별 정보 표 라벨 열 폭 (데스크톱) */
+@media (min-width: 641px){
+  html[lang="zh-Hans"] .fact-list li{ grid-template-columns: 96px minmax(0, 1fr); }
+  html[lang="vi"] .fact-list li{ grid-template-columns: 116px minmax(0, 1fr); }
+  html[lang="th"] .fact-list li{ grid-template-columns: 98px minmax(0, 1fr); }
+}
+
 /* ---------- 반응형 ---------- */
 @media (max-width: 900px){
   .hero .wrap{ grid-template-columns: 1fr; gap: 28px; }
@@ -365,8 +393,13 @@ tr.sub th{ background: var(--green-soft); color: var(--green); }
   .cols-3{ grid-template-columns: 1fr; }
   h1{ font-size: 29px; }
   .site-header .wrap{ min-height: 0; padding-top: 10px; padding-bottom: 10px; }
-  .site-header .lang-bar .wrap{ min-height: 32px; padding-top: 4px; padding-bottom: 4px; }
-  .lang-switch a{ padding: 3px 10px; font-size: 12.5px; }
+  .site-header .lang-bar .wrap{ min-height: 0; padding-top: 6px; padding-bottom: 6px; justify-content: center; gap: 0; }
+  .lang-icon{ display: none; }
+  .lang-switch{
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; max-width: 360px;
+    gap: 2px; padding: 3px; border-radius: 14px;
+  }
+  .lang-switch a{ min-height: 34px; padding: 4px 4px; font-size: 13px; }
   .brand-sub{ display: none; }
   .site-nav ul{ gap: 2px; }
   .site-nav a{ padding: 6px 8px; font-size: 14px; }
@@ -380,7 +413,9 @@ tr.sub th{ background: var(--green-soft); color: var(--green); }
 }
 
 /* 앵커 이동 시 고정 헤더(언어 바 포함)에 제목이 가리지 않도록 */
-[id]{ scroll-margin-top: 136px; }
+[id]{ scroll-margin-top: 140px; }
+html[lang="en"] [id], html[lang="ja"] [id], html[lang="vi"] [id], html[lang="th"] [id]{ scroll-margin-top: 195px; }
 @media (max-width: 640px){
-  [id]{ scroll-margin-top: 150px; }
+  [id]{ scroll-margin-top: 245px; }
+  html[lang="vi"] [id]{ scroll-margin-top: 285px; }
 }
