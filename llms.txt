@@ -105,3 +105,10 @@
 - 정장 대여 사이즈·종류, 본인 정장 착용 안내, 촬영 준비물
 - 프로필 컨셉에 헤어·의상 반셋팅 추가 가능 여부
 - 배경색 추가 옵션·비용
+
+## 언어별 페이지 (한국어 기본 · English · 日本語)
+- 한국어(기본): https://pinacoll.github.io/studiogrin/ (아래 6개 페이지)
+- English: https://pinacoll.github.io/studiogrin/en/ — index, job-photo, id-passport, profile, restoration, guide
+- 日本語: https://pinacoll.github.io/studiogrin/ja/ — index, job-photo, id-passport, profile, restoration, guide
+- 각 페이지 상단의 언어 전환 버튼(한국어 | EN | 日本語)으로 같은 페이지의 다른 언어 버전으로 이동합니다.
+- 영어·일본어 페이지의 가격·주소·영업시간·전화번호·예약 정책은 한국어 원문과 동일한 값입니다.

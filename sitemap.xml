@@ -1,39 +1,183 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pinacoll.github.io/studiogrin/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/"/>
   </url>
   <url>
     <loc>https://pinacoll.github.io/studiogrin/job-photo.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/job-photo.html"/>
   </url>
   <url>
     <loc>https://pinacoll.github.io/studiogrin/id-passport.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/id-passport.html"/>
   </url>
   <url>
     <loc>https://pinacoll.github.io/studiogrin/profile.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/profile.html"/>
   </url>
   <url>
     <loc>https://pinacoll.github.io/studiogrin/restoration.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/restoration.html"/>
   </url>
   <url>
     <loc>https://pinacoll.github.io/studiogrin/guide.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/guide.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/en/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/en/job-photo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/job-photo.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/en/id-passport.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/id-passport.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/en/profile.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/profile.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/en/restoration.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/restoration.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/en/guide.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/guide.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/ja/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/ja/job-photo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/job-photo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/job-photo.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/ja/id-passport.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/id-passport.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/id-passport.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/ja/profile.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/profile.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/profile.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/ja/restoration.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/restoration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/restoration.html"/>
+  </url>
+  <url>
+    <loc>https://pinacoll.github.io/studiogrin/ja/guide.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://pinacoll.github.io/studiogrin/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinacoll.github.io/studiogrin/en/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://pinacoll.github.io/studiogrin/ja/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pinacoll.github.io/studiogrin/guide.html"/>
   </url>
 </urlset>
